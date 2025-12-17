@@ -68,7 +68,7 @@
     "markdown-magic-version-badge": "1.1.1",
     "mocha": "3.2.0",
     "nock": "9.0.2",
-    "nyc": "11.1.0",
+    "nyc": "17.1.0",
     "source-map-support": "0.4.16",
     "ts-node": "^5.0.1",
     "tslint": "^5.9.1",
